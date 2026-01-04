@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estrela do Oriente</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lora:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Lora', serif;
+            background-color: #020617;
+            color: #f8fafc;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, .font-cinzel {
+            font-family: 'Cinzel', serif;
+        }
+        .star-bg {
+            background-image: radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+            background-size: 50px 50px;
+            position: relative;
+        }
+        @keyframes twinkle {
+          0%, 100% { opacity: 0.3; transform: scale(1); }
+          50% { opacity: 0.8; transform: scale(1.2); }
+        }
+        .animate-twinkle {
+          animation: twinkle 3s ease-in-out infinite;
+        }
+        .animate-twinkle-delayed {
+          animation: twinkle 4s ease-in-out infinite 1s;
+        }
+        .animate-twinkle-fast {
+          animation: twinkle 2s ease-in-out infinite 0.5s;
+        }
+        @keyframes iridescent {
+          0% { background-position: 0% 50%; }
+          50% { background-position: 100% 50%; }
+          100% { background-position: 0% 50%; }
+        }
+        .iridescent-glow {
+          background: linear-gradient(
+            90deg,
+            #fbbf24,
+            #fcd34d,
+            #f59e0b,
+            #d97706,
+            #f59e0b,
+            #fcd34d,
+            #fbbf24
+          );
+          background-size: 200% auto;
+          -webkit-background-clip: text;
+          background-clip: text;
+          color: transparent;
+          animation: iridescent 6s ease infinite;
+        }
+        @keyframes text-sparkle {
+          0%, 100% { 
+            filter: brightness(1) saturate(1);
+            text-shadow: 0 0 15px rgba(251, 191, 36, 0.2);
+          }
+          50% { 
+            filter: brightness(1.4) saturate(1.5);
+            text-shadow: 0 0 30px rgba(251, 191, 36, 0.6);
+          }
+        }
+        .sparkle-letter {
+          display: inline-block;
+          animation: text-sparkle 4s ease-in-out infinite;
+        }
+        @keyframes camel-walk {
+          0%, 100% { transform: translate(0, 0) rotate(0deg); }
+          25% { transform: translate(20px, -10px) rotate(2deg); }
+          50% { transform: translate(40px, 0px) rotate(-2deg); }
+          75% { transform: translate(20px, -5px) rotate(1deg); }
+        }
+        .animate-camel-walk {
+          animation: camel-walk 2s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+        }
+        @keyframes shake {
+          0%, 100% { transform: translateX(0); }
+          25% { transform: translateX(-5px); }
+          75% { transform: translateX(5px); }
+        }
+        .animate-shake {
+          animation: shake 0.2s ease-in-out infinite;
+        }
+        .bounce-once {
+          animation: bounce 0.5s ease-out 1;
+        }
+        @keyframes bounce {
+          0%, 100% { transform: translateY(0); }
+          50% { transform: translateY(-20px); }
+        }
+        .ripple-effect {
+          position: absolute;
+          border-radius: 50%;
+          background: rgba(255, 255, 255, 0.4);
+          pointer-events: none;
+          transform: scale(0);
+          animation: ripple 0.6s ease-out;
+        }
+        @keyframes ripple {
+          0% { transform: scale(0); opacity: 0.6; }
+          100% { transform: scale(4); opacity: 0; }
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.34.0"
+  }
+}
+</script>
+</head>
+<body>
+    <div id="root"></div>
+</body>
+</html>

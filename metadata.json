@@ -1,0 +1,7 @@
+{
+  "name": "Eram os 3 Reis Magos",
+  "description": "Uma experiência interativa sobre a jornada de Baltasar, Belchior e Gaspar, incluindo conversas por voz em tempo real e visualizações mágicas.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
